@@ -1,0 +1,104 @@
+{
+  "benchmarkVersion": "1.0",
+  "publishedDate": "2026-11-27",
+  "engine": "HOMR 0.7.1 + NVIDIA T4 GPU + Verovio 6.4 + music21",
+  "licenseNote": "Original scans from third-party historical archives (items 11-12) are not re-hosted; only PaperClef MusicXML/MIDI outputs are provided.",
+  "items": [
+    {
+      "slug": "01-folk-air-clean",
+      "provenance": "Self-engraved from PD folk melody",
+      "license": "CC0 / Public Domain",
+      "inputUrl": "/benchmark/01-folk-air-clean-input.jpg",
+      "musicXmlUrl": "/benchmark/01-folk-air-clean.musicxml",
+      "midiUrl": "/benchmark/01-folk-air-clean.mid"
+    },
+    {
+      "slug": "02-bach-bwv66-clean",
+      "provenance": "Self-engraved from music21 Bach corpus",
+      "license": "CC0 / Public Domain",
+      "inputUrl": "/benchmark/02-bach-bwv66-clean-input.jpg",
+      "musicXmlUrl": "/benchmark/02-bach-bwv66-clean.musicxml",
+      "midiUrl": "/benchmark/02-bach-bwv66-clean.mid"
+    },
+    {
+      "slug": "03-mozart-k545-clean",
+      "provenance": "Self-engraved from PD Mozart K.545",
+      "license": "CC0 / Public Domain",
+      "inputUrl": "/benchmark/03-mozart-k545-clean-input.jpg",
+      "musicXmlUrl": "/benchmark/03-mozart-k545-clean.musicxml",
+      "midiUrl": "/benchmark/03-mozart-k545-clean.mid"
+    },
+    {
+      "slug": "04-haydn-op74-clean",
+      "provenance": "Self-engraved from music21 Haydn corpus",
+      "license": "CC0 / Public Domain",
+      "inputUrl": "/benchmark/04-haydn-op74-clean-input.jpg",
+      "musicXmlUrl": "/benchmark/04-haydn-op74-clean.musicxml",
+      "midiUrl": "/benchmark/04-haydn-op74-clean.mid"
+    },
+    {
+      "slug": "05-folk-air-phone-skew",
+      "provenance": "Self-rendered 6.5\u00b0 phone tilt + lamp shadow",
+      "license": "CC0 / Public Domain",
+      "inputUrl": "/benchmark/05-folk-air-phone-skew-input.jpg",
+      "musicXmlUrl": "/benchmark/05-folk-air-phone-skew.musicxml",
+      "midiUrl": "/benchmark/05-folk-air-phone-skew.mid"
+    },
+    {
+      "slug": "06-bach-bwv66-aged-spine",
+      "provenance": "Self-rendered aged paper + spine shadow",
+      "license": "CC0 / Public Domain",
+      "inputUrl": "/benchmark/06-bach-bwv66-aged-spine-input.jpg",
+      "musicXmlUrl": "/benchmark/06-bach-bwv66-aged-spine.musicxml",
+      "midiUrl": "/benchmark/06-bach-bwv66-aged-spine.mid"
+    },
+    {
+      "slug": "07-mozart-k545-compressed",
+      "provenance": "Self-rendered low-res JPEG + hand blur",
+      "license": "CC0 / Public Domain",
+      "inputUrl": "/benchmark/07-mozart-k545-compressed-input.jpg",
+      "musicXmlUrl": "/benchmark/07-mozart-k545-compressed.musicxml",
+      "midiUrl": "/benchmark/07-mozart-k545-compressed.mid"
+    },
+    {
+      "slug": "08-bach-bwv66-crease-scan",
+      "provenance": "Self-rendered 3.8\u00b0 skew + fold crease",
+      "license": "CC0 / Public Domain",
+      "inputUrl": "/benchmark/08-bach-bwv66-crease-scan-input.jpg",
+      "musicXmlUrl": "/benchmark/08-bach-bwv66-crease-scan.musicxml",
+      "midiUrl": "/benchmark/08-bach-bwv66-crease-scan.mid"
+    },
+    {
+      "slug": "09-beethoven-fur-elise-pdf",
+      "provenance": "Wikimedia Commons PD modern typeset",
+      "license": "Public Domain (PD-US)",
+      "inputUrl": "/benchmark/09-beethoven-fur-elise-pdf-input.jpg",
+      "musicXmlUrl": "/benchmark/09-beethoven-fur-elise-pdf.musicxml",
+      "midiUrl": "/benchmark/09-beethoven-fur-elise-pdf.mid"
+    },
+    {
+      "slug": "10-joplin-solace-pdf",
+      "provenance": "Mutopia / Wikimedia Commons (1909)",
+      "license": "Public Domain (PD-US)",
+      "inputUrl": "/benchmark/10-joplin-solace-pdf-input.jpg",
+      "musicXmlUrl": "/benchmark/10-joplin-solace-pdf.musicxml",
+      "midiUrl": "/benchmark/10-joplin-solace-pdf.mid"
+    },
+    {
+      "slug": "11-beethoven-1867-vintage",
+      "provenance": "1867 first edition archival reference (scan not re-hosted)",
+      "license": "Output CC0 \u00b7 External PD ref",
+      "inputUrl": null,
+      "musicXmlUrl": "/benchmark/11-beethoven-1867-vintage.musicxml",
+      "midiUrl": "/benchmark/11-beethoven-1867-vintage.mid"
+    },
+    {
+      "slug": "12-beethoven-1888-equali",
+      "provenance": "1888 Breitkopf archival reference (scan not re-hosted)",
+      "license": "Output CC0 \u00b7 External PD ref",
+      "inputUrl": null,
+      "musicXmlUrl": "/benchmark/12-beethoven-1888-equali.musicxml",
+      "midiUrl": "/benchmark/12-beethoven-1888-equali.mid"
+    }
+  ]
+}
